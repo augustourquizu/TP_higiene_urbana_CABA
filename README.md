@@ -20,6 +20,12 @@ El notebook los descarga automáticamente.
 - Regresión logística con búsqueda de hiperparámetros y validación cruzada.
 - Random Forest con permutation importance.
 
+## Resultados
+- **Niveles de cumplimiento:** la mayor silueta (0,64) se obtiene con 2 grupos.
+- **Tendencia temporal** (17 períodos, leave-one-out): el MAE fue 4,55 con el baseline, 4,56 con el modelo lineal y 4,41 con el polinomio de grado 2. La mejora es mínima, por lo que no se detecta una tendencia útil para predecir.
+- **Clasificación del criterio** (4 clases): regresión logística con 59% de accuracy en test y 63% en validación cruzada, frente a un baseline de 25%.
+- **Variable más importante:** porcentaje de cumplimiento.
+
 ## Cómo ejecutarlo
 En Google Colab: abrir `TP_higiene_urbana_CABA.ipynb` y elegir "Ejecutar todas".
 
